@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer&#x27;s Belt：存放工具和投掷物的 Minecraft 腰带</title>
+<meta name="description" content="Explorer&#x27;s Belt 是一个 Minecraft 模组：三条腰带，可存放剪刀、末影珍珠、望远镜、指南针等。一个按键就能使用，也可以在轮盘中选择。由一位巴西人制作。">
+<meta property="og:title" content="Explorer's Belt">
+<meta property="og:description" content="A belt for your tools and throwables. Made by a Brazilian.">
+<meta property="og:image" content="https://the-steel-soul.github.io/explorers-belt/assets/og.jpg">
+<meta property="og:type" content="website"><meta property="og:url" content="https://the-steel-soul.github.io/explorers-belt/zh/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="canonical" href="https://the-steel-soul.github.io/explorers-belt/zh/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/explorers-belt/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/explorers-belt/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/explorers-belt/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/explorers-belt/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/explorers-belt/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/explorers-belt/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/explorers-belt/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Rubik:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top" aria-label="Sections">
+  <div class="wrap top-in">
+    <div class="menu">
+      <a href="#features" data-i18n="nav_features">功能</a><a href="#demo" data-i18n="nav_demo">试玩</a><a href="#gallery" data-i18n="nav_gallery">游戏截图</a>
+      <a href="#belts" data-i18n="nav_belts">腰带</a><a href="#items" data-i18n="nav_items">可放物品</a><a href="#recipes" data-i18n="nav_recipes">配方</a>
+      <a href="#controls" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">版本</a><a href="#community" data-i18n="nav_support">支持</a>
+    </div>
+    <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">由一位巴西人制作</span></span>
+    <label class="lang"><span class="sr" data-i18n="lang">语言</span><select id="langSel" aria-label="Language"></select></label>
+  </div>
+</nav>
+
+<main id="top">
+<header class="capa">
+  <div class="wrap">
+    <h1>Explorer's Belt</h1>
+    <p class="sub" data-i18n="hero_lead">剪刀、末影珍珠、望远镜、两个指南针……快捷栏一下子就满了一半。Explorer's Belt 把它们挂在你的腰上。按一个键，物品就会完成它的工作。</p>
+    <div class="row">
+      <a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">在 CurseForge 下载</a>
+      <a class="btn alt" href="#demo" data-i18n="cta_demo">在浏览器中试玩</a>
+      <a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">支持作者</a>
+    </div>
+    <p class="soon-note" data-i18n="soon">CurseForge 正在审核本模组，即将开放下载。</p>
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">由一位巴西人制作</span></p>
+    <div class="hero-belts">
+      <img src="../assets/img/explorers_belt.png" alt="Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/advanced_explorers_belt.png" alt="Advanced Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/master_explorers_belt.png" alt="Master Explorer's Belt" width="96" height="96">
+    </div>
+    <img class="hero-shot" src="../assets/shots/worn.jpg" alt="A player wearing the Master Explorer's Belt with tools hanging from it" width="1280" height="720">
+  </div>
+</header>
+<div class="topo"><div class="wrap"><dl class="stats">
+  <div><dt>3</dt><dd data-i18n="stat_belts">条腰带</dd></div>
+  <div><dt>3 – 5</dt><dd data-i18n="stat_slots">每条腰带的槽位</dd></div>
+  <div><dt>7</dt><dd data-i18n="stat_targets">个版本与加载器</dd></div>
+</dl></div></div>
+
+<section id="features" class="sec">
+  <div class="wrap grid4">
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/shears.png" alt=""></div><h3 data-i18n="f1_t">一键取出，一键放回</h3><p data-i18n="f1_d">剪刀、打火石和刷子会到你手上。再按同一个键就放回去，原来手里的物品也会回到原位。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/ender_pearl.png" alt=""></div><h3 data-i18n="f2_t">从腰带直接投掷</h3><p data-i18n="f2_d">末影珍珠、雪球、鸡蛋和风弹直接从腰间扔出，音效和冷却与原版相同。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/spyglass.png" alt=""></div><h3 data-i18n="f3_t">望远镜和指南针</h3><p data-i18n="f3_d">按住按键即可缩放。指南针显示在副手旁边。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/compass_16.png" alt=""></div><h3 data-i18n="f4_t">按键或轮盘</h3><p data-i18n="f4_d">Z、X、C、V、B 使用第 1 到 5 个槽位。按住 R 打开轮盘。所有按键都可以修改。</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>R</kbd></div></article>
+  </div>
+</section>
+
+<section id="demo" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="demo_t">试玩</h2>
+    <p class="lead2" data-i18n="demo_lead">按 Z、X、C、V、B，或点击屏幕下方的按钮。剪刀会到手上再放回，末影珍珠和火焰弹带冷却投出，望远镜会缩放，指南针显示在副手旁边。</p>
+    <div class="stage sky"><canvas id="demoCanvas" width="1440" height="600" aria-label="Interactive model of the game screen"></canvas></div>
+    <div class="demo-keys" id="demoKeys"></div>
+    <p class="note"><span data-i18n="demo_note">在浏览器中绘制的游戏画面小模型。</span> <button class="btn sm alt" id="refill" type="button" data-i18n="btn_refill">重新装满</button></p>
+  </div>
+</section>
+
+<section id="gallery" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="gal_t">游戏截图</h2>
+    <p class="lead2" data-i18n="gal_lead">Minecraft 26.4 和 1.21.1 的真实截图。</p>
+    <div class="gal">
+      <figure><img src="../assets/shots/three-belts.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_three">三条腰带：3、4、5 个槽位。携带的物品会显示在身上。</figcaption></figure>
+      <figure><img src="../assets/shots/hud.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_hud">腰带在快捷栏上方，指南针在副手旁边。</figcaption></figure>
+      <figure><img src="../assets/shots/wheel.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_wheel">选择轮盘：按住 R，指向，松开。按键可以修改。</figcaption></figure>
+      <figure><img src="../assets/shots/belt-screen.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_screen">腰带界面：潜行 + 右键打开。不需要工作台。</figcaption></figure>
+      <figure><img src="../assets/shots/spyglass.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_spyglass">望远镜：按住按键即可直接从腰带缩放。</figcaption></figure>
+      <figure><img src="../assets/shots/worn.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_worn">穿在身上：工具挂在腰带上，弹药放在小袋里。</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="belts" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="belts_t">三条腰带</h2>
+    <p class="lead2"><span data-i18n="belts_lead">升级腰带会保留里面的所有物品。</span> <span data-i18n="open_how">右键穿上腰带。潜行 + 右键打开，拿在手中或在任何物品栏中都可以。不需要工作台。</span></p>
+    <div class="belts" id="beltGrid"></div>
+  </div>
+</section>
+
+<section id="items" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="items_t">可以放进腰带的物品</h2>
+    <div class="items-list">
+      <div class="gui it"><div class="icons"><img src="../assets/img/shears.png" alt=""><img src="../assets/img/flint_and_steel.png" alt=""><img src="../assets/img/brush.png" alt=""></div><p><b data-i18n="it_tools_t">剪刀、打火石、刷子</b>: <span data-i18n="it_tools_d">会到你手上。同一个键放回，原来手里的物品回到原位。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/ender_pearl.png" alt=""><img src="../assets/img/snowball.png" alt=""><img src="../assets/img/egg.png" alt=""><img src="../assets/img/wind_charge.png" alt=""></div><p><b data-i18n="it_throw_t">末影珍珠、雪球、鸡蛋、风弹</b>: <span data-i18n="it_throw_d">直接从腰带投掷，音效和冷却与原版相同。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/fire_charge.png" alt=""></div><p><b data-i18n="it_fire_t">火焰弹</b>: <span data-i18n="it_fire_d">发射一个小型烈焰人火球。不会爆炸，冷却 1 秒。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/spyglass.png" alt=""></div><p><b data-i18n="it_spy_t">望远镜</b>: <span data-i18n="it_spy_d">按住按键即可缩放。从轮盘使用时，会一直保持，直到再次按下轮盘键。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/compass_16.png" alt=""><img src="../assets/img/recovery_compass_16.png" alt=""></div><p><b data-i18n="it_comp_t">指南针和追溯指针</b>: <span data-i18n="it_comp_d">显示在副手槽旁边。按键可以隐藏或显示。</span></p></div>
+    </div>
+    <p class="note" data-i18n="it_note">风弹需要 Minecraft 1.21 或更新版本，因此 1.20.1 版本中没有。切换快捷栏槽位或打开物品栏时，手中的工具也会自动放回。</p>
+  </div>
+</section>
+
+<section id="recipes" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="recipes_t">配方</h2>
+    <p class="lead2" data-i18n="recipes_lead">升级会保留腰带里的所有物品。</p>
+    <div class="recipes" id="recipeGrid"></div>
+  </div>
+</section>
+
+<section id="controls" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="keys_t">操作</h2>
+    <p class="lead2" data-i18n="keys_lead">可以只用按键、只用轮盘，或两者都用。所有按键都可以在腰带设置或 Minecraft 的按键设置中修改，也支持鼠标按键。与其他操作冲突的按键显示为红色，按 Esc 可清空。</p>
+    <div class="two">
+      <div class="card"><table class="stack" id="keysT"></table></div>
+      <div class="card"><h3 data-i18n="mode_t">选择方式</h3><ul class="list"><li data-i18n="m_both">按键和轮盘（默认）</li><li data-i18n="m_keys">每个槽位一个按键</li><li data-i18n="m_wheel">轮盘</li></ul></div>
+    </div>
+    <div class="two mt-s">
+      <div class="card"><h3 data-i18n="opts_t">腰带设置</h3><p class="note" data-i18n="opts_lead">在腰带界面的按钮或模组菜单中打开。</p><ul class="list mt-s"><li data-i18n="o_hud">在屏幕上显示腰带</li><li data-i18n="o_keys">按键名称</li><li data-i18n="o_empty">空槽位</li><li data-i18n="o_size">大小</li><li data-i18n="o_pos">腰带和指南针的位置（左右与高度）</li><li data-i18n="o_reset">重置</li></ul></div>
+      <div class="card"><h3 data-i18n="srv_t">服务器与整合包</h3><p data-i18n="srv_file">在 config/explorers_belt-server.properties 中：</p>
+        <ul class="list mt-s"><li><code>fireballs</code>: <span data-i18n="srv_fb">开启或关闭火焰弹的火球。</span></li><li><code>fireballsLightFires</code>: <span data-i18n="srv_light">火球是否会点燃方块。</span></li><li><code>fireballCooldownTicks</code>: <span data-i18n="srv_cd">火球冷却，单位为刻（20 刻 = 1 秒）。</span></li></ul>
+        <p class="note" data-i18n="srv_tags">通过数据包，用 explorers_belt:tools、explorers_belt:throwables 和 explorers_belt:compasses 标签加入其他模组的物品。</p><p class="note" data-i18n="ing">游戏内，本模组支持英语、巴西葡萄牙语和西班牙语。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="versions" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="versions_t">版本与加载器</h2>
+    <p class="lead2" data-i18n="versions_lead">客户端和服务器都需要安装。请选择与你的 Minecraft 版本和加载器完全对应的文件。</p>
+    <div class="card scroll"><table class="stack" id="versT"></table></div>
+    <p class="note" data-i18n="forge_note">在 Forge 26.4 中，腰带界面上的箭头按钮可以取下腰带。</p>
+    <div class="pb mt">
+      <img src="../assets/shots/with-potion-belt.jpg" alt="" loading="lazy" width="1280" height="720">
+      <div><h3 data-i18n="pb_t">搭配 Potion Belt 更好用</h3><p data-i18n="pb_d">专为与 Potion Belt 一起佩戴而设计。两者各有自己的槽位、屏幕一侧和按键。</p><p class="mt-s"><a class="btn alt" href="https://the-steel-soul.github.io/potion-belt/" data-i18n="pb_link">访问 Potion Belt 网站</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="sec community">
+  <div class="wrap com-in">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">由一位巴西人制作</span></p>
+    <h2 data-i18n="com_title">独立作者，与社区同行</h2>
+    <p class="lead2" data-i18n="com_text">The Steel Soul 独立制作 Minecraft 模组，背后没有工作室或公司。我们依靠社区，你的每一份支持都意义重大。</p>
+    <div class="row center">
+      <a class="btn gold patreon-link" data-i18n="com_patreon" target="_blank" rel="noopener">在 Patreon 上支持</a>
+      <span class="btn alt disabled" aria-disabled="true" data-i18n="com_discord">Discord：即将开放</span>
+      <a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">The Steel Soul 的全部模组</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="foot">由巴西人 The Steel Soul 为全世界的玩家制作。</span></p>
+    <div class="row"><a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">在 CurseForge 下载</a><a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">支持作者</a><a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">The Steel Soul 的全部模组</a></div>
+    <small><span data-i18n="footer_disc">非 Minecraft 官方产品。未经 Mojang 或 Microsoft 批准，也与其无关。</span> <span class="ver"></span></small>
+  </div>
+</footer>
+
+<script>window.FIXED_LANG='zh';window.SITE_BASE='../';</script>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

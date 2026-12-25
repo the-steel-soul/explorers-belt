@@ -1,0 +1,27 @@
+/* Explorer's Belt additions on top of the shared style.css */
+.hero-belts{display:flex;gap:18px;justify-content:center;margin-top:20px}
+.hero-belts img{width:80px;height:80px;filter:drop-shadow(0 4px 0 #0008)}
+.hero-shot{display:block;width:min(100%,880px);height:auto;margin:22px auto 0;border:4px solid;border-color:#fff #555 #555 #fff;image-rendering:auto}
+.soon-note{margin:12px auto 0;color:var(--ouro);font-size:15px}
+.btn.gold{background:#f0b12c;color:#2a1d02;border-color:#ffe08a #9a6b0a #9a6b0a #ffe08a}
+.btn.disabled{cursor:default;opacity:.85}.btn.disabled:hover{filter:none}
+.demo-keys{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.demo-keys button{display:flex;align-items:center;gap:8px;min-height:48px;padding:0 12px;background:var(--cel);border:3px solid;border-color:#fff #373737 #373737 #fff;cursor:pointer;font:400 22px/1 var(--px);color:#1b1b1b}
+.demo-keys button img{width:28px;height:28px}
+.demo-keys button[aria-pressed=true]{background:#a9e66f}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:22px 18px}
+.gal figure{margin:0}.gal img{display:block;width:100%;height:auto;border:4px solid;border-color:#fff #555 #555 #fff;image-rendering:auto}
+.gal figcaption{margin-top:8px;color:var(--mut)}
+.belts{display:grid;gap:16px;grid-template-columns:repeat(auto-fill,minmax(min(100%,340px),1fr))}
+.belt h3{display:flex;gap:10px;align-items:center}.belt h3 img{width:40px;height:40px}
+.belt .scr{display:block;width:100%;height:auto;margin-top:10px}
+.items-list{display:grid;gap:10px;margin-top:16px}
+.it{display:flex;gap:16px;align-items:center;padding:10px 14px}
+.it .icons{display:flex;gap:4px;flex:none;min-width:150px}.it .icons img{width:32px;height:32px;background:var(--cel);border:2px solid;border-color:#373737 #fff #fff #373737;padding:2px}
+@media(max-width:560px){.it{flex-direction:column;align-items:flex-start}}
+.pb{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:center}
+.pb img{width:100%;height:auto;border:4px solid;border-color:#fff #555 #555 #fff;image-rendering:auto}
+@media(max-width:860px){.pb{grid-template-columns:minmax(0,1fr)}}
+.community{background:radial-gradient(ellipse at top,#4a3416 0%,var(--faixa) 70%)}
+.com-in{text-align:center}.com-in .lead2{margin-left:auto;margin-right:auto}
+.com-in .br{display:flex;gap:10px;justify-content:center;align-items:center;margin-bottom:12px}

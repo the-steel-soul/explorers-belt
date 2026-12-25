@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer&#x27;s Belt：道具と投げ物を入れる Minecraft のベルト</title>
+<meta name="description" content="Explorer&#x27;s Belt は Minecraft の MOD です。ハサミ、エンダーパール、望遠鏡、コンパスなどを入れる 3 種類のベルト。キー 1 つで使えて、ホイールでも選べます。ブラジル人が制作。">
+<meta property="og:title" content="Explorer's Belt">
+<meta property="og:description" content="A belt for your tools and throwables. Made by a Brazilian.">
+<meta property="og:image" content="https://the-steel-soul.github.io/explorers-belt/assets/og.jpg">
+<meta property="og:type" content="website"><meta property="og:url" content="https://the-steel-soul.github.io/explorers-belt/ja/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="canonical" href="https://the-steel-soul.github.io/explorers-belt/ja/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/explorers-belt/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/explorers-belt/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/explorers-belt/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/explorers-belt/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/explorers-belt/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/explorers-belt/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/explorers-belt/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Rubik:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top" aria-label="Sections">
+  <div class="wrap top-in">
+    <div class="menu">
+      <a href="#features" data-i18n="nav_features">特徴</a><a href="#demo" data-i18n="nav_demo">試す</a><a href="#gallery" data-i18n="nav_gallery">ゲーム内</a>
+      <a href="#belts" data-i18n="nav_belts">ベルト</a><a href="#items" data-i18n="nav_items">入るもの</a><a href="#recipes" data-i18n="nav_recipes">レシピ</a>
+      <a href="#controls" data-i18n="nav_config">操作</a><a href="#versions" data-i18n="nav_versions">バージョン</a><a href="#community" data-i18n="nav_support">応援</a>
+    </div>
+    <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">ブラジル人が制作</span></span>
+    <label class="lang"><span class="sr" data-i18n="lang">言語</span><select id="langSel" aria-label="Language"></select></label>
+  </div>
+</nav>
+
+<main id="top">
+<header class="capa">
+  <div class="wrap">
+    <h1>Explorer's Belt</h1>
+    <p class="sub" data-i18n="hero_lead">ハサミ、エンダーパール、望遠鏡、コンパス 2 つ……ホットバーの半分が埋まってしまう。Explorer's Belt なら、全部腰に下げられます。キーを 1 つ押せば、アイテムが仕事をします。</p>
+    <div class="row">
+      <a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">CurseForge でダウンロード</a>
+      <a class="btn alt" href="#demo" data-i18n="cta_demo">ブラウザで試す</a>
+      <a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">クリエイターを応援</a>
+    </div>
+    <p class="soon-note" data-i18n="soon">CurseForge で MOD を審査中です。まもなくダウンロードできます。</p>
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">ブラジル人が制作</span></p>
+    <div class="hero-belts">
+      <img src="../assets/img/explorers_belt.png" alt="Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/advanced_explorers_belt.png" alt="Advanced Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/master_explorers_belt.png" alt="Master Explorer's Belt" width="96" height="96">
+    </div>
+    <img class="hero-shot" src="../assets/shots/worn.jpg" alt="A player wearing the Master Explorer's Belt with tools hanging from it" width="1280" height="720">
+  </div>
+</header>
+<div class="topo"><div class="wrap"><dl class="stats">
+  <div><dt>3</dt><dd data-i18n="stat_belts">種類のベルト</dd></div>
+  <div><dt>3 – 5</dt><dd data-i18n="stat_slots">ベルトごとのスロット</dd></div>
+  <div><dt>7</dt><dd data-i18n="stat_targets">バージョンとローダー</dd></div>
+</dl></div></div>
+
+<section id="features" class="sec">
+  <div class="wrap grid4">
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/shears.png" alt=""></div><h3 data-i18n="f1_t">キー 1 つで出して、同じキーで戻す</h3><p data-i18n="f1_d">ハサミ、火打石と打ち金、ブラシが手に移ります。同じキーで戻り、持っていたアイテムも元の場所に戻ります。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/ender_pearl.png" alt=""></div><h3 data-i18n="f2_t">ベルトから投げる</h3><p data-i18n="f2_d">エンダーパール、雪玉、卵、ウィンドチャージを腰から直接投げます。音とクールダウンはバニラと同じ。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/spyglass.png" alt=""></div><h3 data-i18n="f3_t">望遠鏡とコンパス</h3><p data-i18n="f3_d">キーを押し続けるとズーム。コンパスはオフハンドの横に表示されます。</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/compass_16.png" alt=""></div><h3 data-i18n="f4_t">キーかホイール</h3><p data-i18n="f4_d">Z、X、C、V、B でスロット 1〜5 を使用。R 長押しでホイール。すべてのキーは変更できます。</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>R</kbd></div></article>
+  </div>
+</section>
+
+<section id="demo" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="demo_t">試してみる</h2>
+    <p class="lead2" data-i18n="demo_lead">Z、X、C、V、B を押すか、画面の下のボタンをタップしてください。ハサミは手に移って戻り、エンダーパールとファイヤーチャージはクールダウン付きで投げられ、望遠鏡はズームし、コンパスはオフハンドの横に表示されます。</p>
+    <div class="stage sky"><canvas id="demoCanvas" width="1440" height="600" aria-label="Interactive model of the game screen"></canvas></div>
+    <div class="demo-keys" id="demoKeys"></div>
+    <p class="note"><span data-i18n="demo_note">ブラウザで描いた、ゲーム画面の小さなモデルです。</span> <button class="btn sm alt" id="refill" type="button" data-i18n="btn_refill">補充する</button></p>
+  </div>
+</section>
+
+<section id="gallery" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="gal_t">ゲーム内</h2>
+    <p class="lead2" data-i18n="gal_lead">Minecraft 26.4 と 1.21.1 の実際の画面です。</p>
+    <div class="gal">
+      <figure><img src="../assets/shots/three-belts.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_three">3 種類のベルト：3、4、5 スロット。持っているものが体に表示されます。</figcaption></figure>
+      <figure><img src="../assets/shots/hud.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_hud">ベルトはホットバーの上、コンパスはオフハンドの横。</figcaption></figure>
+      <figure><img src="../assets/shots/wheel.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_wheel">選択ホイール：R を押したまま指して離す。キーは変更できます。</figcaption></figure>
+      <figure><img src="../assets/shots/belt-screen.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_screen">ベルトの画面：スニーク + 右クリックで開きます。作業台は不要。</figcaption></figure>
+      <figure><img src="../assets/shots/spyglass.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_spyglass">望遠鏡：キーを押し続けると、ベルトから直接ズーム。</figcaption></figure>
+      <figure><img src="../assets/shots/worn.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_worn">体に装着：道具はベルトに下がり、投げ物はポーチに入ります。</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="belts" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="belts_t">3 種類のベルト</h2>
+    <p class="lead2"><span data-i18n="belts_lead">ベルトをアップグレードしても中身はすべて残ります。</span> <span data-i18n="open_how">右クリックでベルトを装着。スニーク + 右クリックで開きます。手に持っていても、どのインベントリの中でも開けます。作業台は不要。</span></p>
+    <div class="belts" id="beltGrid"></div>
+  </div>
+</section>
+
+<section id="items" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="items_t">ベルトに入るもの</h2>
+    <div class="items-list">
+      <div class="gui it"><div class="icons"><img src="../assets/img/shears.png" alt=""><img src="../assets/img/flint_and_steel.png" alt=""><img src="../assets/img/brush.png" alt=""></div><p><b data-i18n="it_tools_t">ハサミ、火打石と打ち金、ブラシ</b>: <span data-i18n="it_tools_d">手に移ります。同じキーで戻り、持っていたアイテムも元の場所に戻ります。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/ender_pearl.png" alt=""><img src="../assets/img/snowball.png" alt=""><img src="../assets/img/egg.png" alt=""><img src="../assets/img/wind_charge.png" alt=""></div><p><b data-i18n="it_throw_t">エンダーパール、雪玉、卵、ウィンドチャージ</b>: <span data-i18n="it_throw_d">ベルトから直接投げます。音とクールダウンはバニラと同じ。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/fire_charge.png" alt=""></div><p><b data-i18n="it_fire_t">ファイヤーチャージ</b>: <span data-i18n="it_fire_d">小さなブレイズの火の玉を撃ちます。爆発せず、クールダウンは 1 秒。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/spyglass.png" alt=""></div><p><b data-i18n="it_spy_t">望遠鏡</b>: <span data-i18n="it_spy_d">キーを押し続けるとズーム。ホイールから使うと、もう一度ホイールキーを押すまで続きます。</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/compass_16.png" alt=""><img src="../assets/img/recovery_compass_16.png" alt=""></div><p><b data-i18n="it_comp_t">コンパスとリカバリーコンパス</b>: <span data-i18n="it_comp_d">オフハンドスロットの横に表示されます。キーで表示・非表示を切り替えます。</span></p></div>
+    </div>
+    <p class="note" data-i18n="it_note">ウィンドチャージは Minecraft 1.21 以降のアイテムなので、1.20.1 版にはありません。ホットバーのスロットを変えたりインベントリを開いたりしたときも、手の道具はベルトに戻ります。</p>
+  </div>
+</section>
+
+<section id="recipes" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="recipes_t">レシピ</h2>
+    <p class="lead2" data-i18n="recipes_lead">アップグレードしても、ベルトの中身はすべて残ります。</p>
+    <div class="recipes" id="recipeGrid"></div>
+  </div>
+</section>
+
+<section id="controls" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="keys_t">操作</h2>
+    <p class="lead2" data-i18n="keys_lead">キーだけ、ホイールだけ、または両方を使えます。すべてのキーはベルトの設定か Minecraft の操作設定で変更でき、マウスボタンも使えます。他の操作と重なるキーは赤で表示され、Esc で未割り当てにできます。</p>
+    <div class="two">
+      <div class="card"><table class="stack" id="keysT"></table></div>
+      <div class="card"><h3 data-i18n="mode_t">選択方法</h3><ul class="list"><li data-i18n="m_both">キーとホイール（初期設定）</li><li data-i18n="m_keys">スロットごとにキー 1 つ</li><li data-i18n="m_wheel">ホイール</li></ul></div>
+    </div>
+    <div class="two mt-s">
+      <div class="card"><h3 data-i18n="opts_t">ベルトの設定</h3><p class="note" data-i18n="opts_lead">ベルトの画面のボタン、または MOD メニューから開きます。</p><ul class="list mt-s"><li data-i18n="o_hud">ベルトを画面に表示</li><li data-i18n="o_keys">キー名</li><li data-i18n="o_empty">空きスロット</li><li data-i18n="o_size">大きさ</li><li data-i18n="o_pos">ベルトとコンパスの位置（左右と高さ）</li><li data-i18n="o_reset">リセット</li></ul></div>
+      <div class="card"><h3 data-i18n="srv_t">サーバーと MOD パック向け</h3><p data-i18n="srv_file">config/explorers_belt-server.properties で：</p>
+        <ul class="list mt-s"><li><code>fireballs</code>: <span data-i18n="srv_fb">ファイヤーチャージの火の玉のオン・オフ。</span></li><li><code>fireballsLightFires</code>: <span data-i18n="srv_light">火の玉で火がつくかどうか。</span></li><li><code>fireballCooldownTicks</code>: <span data-i18n="srv_cd">火の玉のクールダウン（tick 単位、20 tick = 1 秒）。</span></li></ul>
+        <p class="note" data-i18n="srv_tags">データパックで、explorers_belt:tools、explorers_belt:throwables、explorers_belt:compasses のタグに他の MOD のアイテムを追加できます。</p><p class="note" data-i18n="ing">ゲーム内では、MOD は英語・ブラジルポルトガル語・スペイン語に対応しています。</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="versions" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="versions_t">バージョンとローダー</h2>
+    <p class="lead2" data-i18n="versions_lead">クライアントとサーバーの両方に入れてください。お使いの Minecraft バージョンとローダーに完全に合うファイルを選びます。</p>
+    <div class="card scroll"><table class="stack" id="versT"></table></div>
+    <p class="note" data-i18n="forge_note">Forge 26.4 では、ベルトの画面の矢印ボタンでベルトを外します。</p>
+    <div class="pb mt">
+      <img src="../assets/shots/with-potion-belt.jpg" alt="" loading="lazy" width="1280" height="720">
+      <div><h3 data-i18n="pb_t">Potion Belt と一緒に</h3><p data-i18n="pb_d">Potion Belt と一緒に装着できるように作られています。それぞれ専用のスロット、画面の側、キーがあります。</p><p class="mt-s"><a class="btn alt" href="https://the-steel-soul.github.io/potion-belt/" data-i18n="pb_link">Potion Belt のサイトへ</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="sec community">
+  <div class="wrap com-in">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">ブラジル人が制作</span></p>
+    <h2 data-i18n="com_title">コミュニティと歩む個人制作</h2>
+    <p class="lead2" data-i18n="com_text">The Steel Soulは、スタジオや会社に頼らず個人でMinecraftのModを作っています。支えはコミュニティのみなさんです。応援が大きな力になります。</p>
+    <div class="row center">
+      <a class="btn gold patreon-link" data-i18n="com_patreon" target="_blank" rel="noopener">Patreonで応援する</a>
+      <span class="btn alt disabled" aria-disabled="true" data-i18n="com_discord">Discord:近日公開</span>
+      <a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">The Steel Soulの全Mod</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="foot">ブラジル人の The Steel Soul が、世界中のプレイヤーのために制作。</span></p>
+    <div class="row"><a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">CurseForge でダウンロード</a><a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">クリエイターを応援</a><a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">The Steel Soulの全Mod</a></div>
+    <small><span data-i18n="footer_disc">Minecraft の公式製品ではありません。Mojang および Microsoft の承認を受けておらず、両社とは関係ありません。</span> <span class="ver"></span></small>
+  </div>
+</footer>
+
+<script>window.FIXED_LANG='ja';window.SITE_BASE='../';</script>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

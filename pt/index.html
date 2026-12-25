@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer&#x27;s Belt: cinto de Minecraft para ferramentas e arremessáveis</title>
+<meta name="description" content="Explorer&#x27;s Belt é um mod de Minecraft: três cintos que guardam tesoura, pérolas, luneta, bússolas e mais. Uma tecla usa o item, ou escolha na roda. Feito por um brasileiro.">
+<meta property="og:title" content="Explorer's Belt">
+<meta property="og:description" content="A belt for your tools and throwables. Made by a Brazilian.">
+<meta property="og:image" content="https://the-steel-soul.github.io/explorers-belt/assets/og.jpg">
+<meta property="og:type" content="website"><meta property="og:url" content="https://the-steel-soul.github.io/explorers-belt/pt/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="canonical" href="https://the-steel-soul.github.io/explorers-belt/pt/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/explorers-belt/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/explorers-belt/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/explorers-belt/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/explorers-belt/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/explorers-belt/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/explorers-belt/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/explorers-belt/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Rubik:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top" aria-label="Sections">
+  <div class="wrap top-in">
+    <div class="menu">
+      <a href="#features" data-i18n="nav_features">Recursos</a><a href="#demo" data-i18n="nav_demo">Teste</a><a href="#gallery" data-i18n="nav_gallery">No jogo</a>
+      <a href="#belts" data-i18n="nav_belts">Cintos</a><a href="#items" data-i18n="nav_items">O que entra</a><a href="#recipes" data-i18n="nav_recipes">Receitas</a>
+      <a href="#controls" data-i18n="nav_config">Controles</a><a href="#versions" data-i18n="nav_versions">Versões</a><a href="#community" data-i18n="nav_support">Apoie</a>
+    </div>
+    <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Feito por um brasileiro</span></span>
+    <label class="lang"><span class="sr" data-i18n="lang">Idioma</span><select id="langSel" aria-label="Language"></select></label>
+  </div>
+</nav>
+
+<main id="top">
+<header class="capa">
+  <div class="wrap">
+    <h1>Explorer's Belt</h1>
+    <p class="sub" data-i18n="hero_lead">Tesoura, pérolas, luneta, duas bússolas... e metade da sua hotbar já era. O Explorer's Belt guarda tudo isso na cintura. Aperte uma tecla e o item faz o trabalho dele.</p>
+    <div class="row">
+      <a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">Baixar no CurseForge</a>
+      <a class="btn alt" href="#demo" data-i18n="cta_demo">Testar no navegador</a>
+      <a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">Apoiar o criador</a>
+    </div>
+    <p class="soon-note" data-i18n="soon">O CurseForge está analisando o mod. O download abre em breve.</p>
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Feito por um brasileiro</span></p>
+    <div class="hero-belts">
+      <img src="../assets/img/explorers_belt.png" alt="Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/advanced_explorers_belt.png" alt="Advanced Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/master_explorers_belt.png" alt="Master Explorer's Belt" width="96" height="96">
+    </div>
+    <img class="hero-shot" src="../assets/shots/worn.jpg" alt="A player wearing the Master Explorer's Belt with tools hanging from it" width="1280" height="720">
+  </div>
+</header>
+<div class="topo"><div class="wrap"><dl class="stats">
+  <div><dt>3</dt><dd data-i18n="stat_belts">cintos</dd></div>
+  <div><dt>3 – 5</dt><dd data-i18n="stat_slots">espaços por cinto</dd></div>
+  <div><dt>7</dt><dd data-i18n="stat_targets">versões e loaders</dd></div>
+</dl></div></div>
+
+<section id="features" class="sec">
+  <div class="wrap grid4">
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/shears.png" alt=""></div><h3 data-i18n="f1_t">Uma tecla tira, a mesma devolve</h3><p data-i18n="f1_d">Tesoura, isqueiro e pincel vão para a mão. A mesma tecla devolve, e o item que você segurava volta para o lugar.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/ender_pearl.png" alt=""></div><h3 data-i18n="f2_t">Arremessado do cinto</h3><p data-i18n="f2_d">Pérolas do Ender, bolas de neve, ovos e cargas de vento saem direto da cintura, com o som e a recarga normais.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/spyglass.png" alt=""></div><h3 data-i18n="f3_t">Luneta e bússolas</h3><p data-i18n="f3_d">Segure a tecla para dar zoom. As bússolas ficam na tela, ao lado da mão secundária.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/compass_16.png" alt=""></div><h3 data-i18n="f4_t">Teclas ou roda</h3><p data-i18n="f4_d">Z, X, C, V e B usam os espaços 1 a 5. Segure R para a roda. Todas as teclas podem ser trocadas.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>R</kbd></div></article>
+  </div>
+</section>
+
+<section id="demo" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="demo_t">Teste</h2>
+    <p class="lead2" data-i18n="demo_lead">Aperte Z, X, C, V e B, ou toque nos botões abaixo da tela. A tesoura vai para a mão e volta, a pérola e a carga de fogo são arremessadas com a recarga, a luneta dá zoom e a bússola aparece ao lado da mão secundária.</p>
+    <div class="stage sky"><canvas id="demoCanvas" width="1440" height="600" aria-label="Interactive model of the game screen"></canvas></div>
+    <div class="demo-keys" id="demoKeys"></div>
+    <p class="note"><span data-i18n="demo_note">Um modelo pequeno da tela do jogo, desenhado no navegador.</span> <button class="btn sm alt" id="refill" type="button" data-i18n="btn_refill">Encher de novo</button></p>
+  </div>
+</section>
+
+<section id="gallery" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="gal_t">No jogo</h2>
+    <p class="lead2" data-i18n="gal_lead">Capturas reais do Minecraft 26.4 e 1.21.1.</p>
+    <div class="gal">
+      <figure><img src="../assets/shots/three-belts.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_three">Três cintos: 3, 4 e 5 espaços. O que você carrega aparece no corpo.</figcaption></figure>
+      <figure><img src="../assets/shots/hud.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_hud">Cinto acima da hotbar, bússola ao lado da mão secundária.</figcaption></figure>
+      <figure><img src="../assets/shots/wheel.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_wheel">Roda de seleção: segure R, aponte, solte. A tecla pode ser trocada.</figcaption></figure>
+      <figure><img src="../assets/shots/belt-screen.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_screen">Tela do cinto: agachar + botão direito abre. Não precisa de bancada.</figcaption></figure>
+      <figure><img src="../assets/shots/spyglass.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_spyglass">Luneta: segure a tecla para dar zoom, direto do cinto.</figcaption></figure>
+      <figure><img src="../assets/shots/worn.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_worn">No corpo: as ferramentas ficam penduradas e as cargas nas bolsinhas.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="belts" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="belts_t">Três cintos</h2>
+    <p class="lead2"><span data-i18n="belts_lead">Melhorar o cinto mantém tudo o que está dentro.</span> <span data-i18n="open_how">Botão direito veste o cinto. Agachar + botão direito abre, na mão ou em qualquer inventário. Não precisa de bancada.</span></p>
+    <div class="belts" id="beltGrid"></div>
+  </div>
+</section>
+
+<section id="items" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="items_t">O que entra no cinto</h2>
+    <div class="items-list">
+      <div class="gui it"><div class="icons"><img src="../assets/img/shears.png" alt=""><img src="../assets/img/flint_and_steel.png" alt=""><img src="../assets/img/brush.png" alt=""></div><p><b data-i18n="it_tools_t">Tesoura, isqueiro e pincel</b>: <span data-i18n="it_tools_d">vão para a mão. A mesma tecla devolve, e o item que você segurava volta para o lugar.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/ender_pearl.png" alt=""><img src="../assets/img/snowball.png" alt=""><img src="../assets/img/egg.png" alt=""><img src="../assets/img/wind_charge.png" alt=""></div><p><b data-i18n="it_throw_t">Pérola do Ender, bola de neve, ovos e carga de vento</b>: <span data-i18n="it_throw_d">arremessados direto do cinto, com o som e a recarga normais.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/fire_charge.png" alt=""></div><p><b data-i18n="it_fire_t">Carga de fogo</b>: <span data-i18n="it_fire_d">dispara uma bola de fogo pequena de Blaze, sem explosão, com 1 segundo de recarga.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/spyglass.png" alt=""></div><p><b data-i18n="it_spy_t">Luneta</b>: <span data-i18n="it_spy_d">segure a tecla para dar zoom. Pela roda, fica até apertar a tecla da roda de novo.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/compass_16.png" alt=""><img src="../assets/img/recovery_compass_16.png" alt=""></div><p><b data-i18n="it_comp_t">Bússola e bússola de recuperação</b>: <span data-i18n="it_comp_d">ficam na tela, ao lado da mão secundária. A tecla esconde ou mostra.</span></p></div>
+    </div>
+    <p class="note" data-i18n="it_note">A carga de vento só existe a partir do Minecraft 1.21, por isso não está na versão 1.20.1. A ferramenta na mão também volta ao trocar de slot da hotbar ou abrir um inventário.</p>
+  </div>
+</section>
+
+<section id="recipes" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="recipes_t">Receitas</h2>
+    <p class="lead2" data-i18n="recipes_lead">Melhorar o cinto mantém tudo o que está dentro.</p>
+    <div class="recipes" id="recipeGrid"></div>
+  </div>
+</section>
+
+<section id="controls" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="keys_t">Controles</h2>
+    <p class="lead2" data-i18n="keys_lead">Use só as teclas, só a roda ou os dois. Todas as teclas podem ser trocadas nas opções do cinto ou no menu Controles do Minecraft, e botões do mouse também servem. Tecla já usada por outra coisa fica vermelha, e Esc deixa sem tecla.</p>
+    <div class="two">
+      <div class="card"><table class="stack" id="keysT"></table></div>
+      <div class="card"><h3 data-i18n="mode_t">Seleção</h3><ul class="list"><li data-i18n="m_both">Teclas e roda (padrão)</li><li data-i18n="m_keys">Uma tecla por espaço</li><li data-i18n="m_wheel">Roda</li></ul></div>
+    </div>
+    <div class="two mt-s">
+      <div class="card"><h3 data-i18n="opts_t">Opções do cinto</h3><p class="note" data-i18n="opts_lead">Abra pelo botão na tela do cinto ou pelo menu de mods.</p><ul class="list mt-s"><li data-i18n="o_hud">Mostrar o cinto na tela</li><li data-i18n="o_keys">Nome das teclas</li><li data-i18n="o_empty">Espaços vazios</li><li data-i18n="o_size">Tamanho</li><li data-i18n="o_pos">Posição do cinto e da bússola, para o lado e na altura</li><li data-i18n="o_reset">Restaurar</li></ul></div>
+      <div class="card"><h3 data-i18n="srv_t">Para servidores e modpacks</h3><p data-i18n="srv_file">Em config/explorers_belt-server.properties:</p>
+        <ul class="list mt-s"><li><code>fireballs</code>: <span data-i18n="srv_fb">liga ou desliga a bola de fogo da carga de fogo.</span></li><li><code>fireballsLightFires</code>: <span data-i18n="srv_light">se a bola de fogo acende fogo.</span></li><li><code>fireballCooldownTicks</code>: <span data-i18n="srv_cd">recarga da bola de fogo, em ticks (20 ticks = 1 s).</span></li></ul>
+        <p class="note" data-i18n="srv_tags">Inclua itens de outros mods por datapack, nas tags explorers_belt:tools, explorers_belt:throwables e explorers_belt:compasses.</p><p class="note" data-i18n="ing">No jogo, o mod fala inglês, português do Brasil e espanhol.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="versions" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="versions_t">Versões e loaders</h2>
+    <p class="lead2" data-i18n="versions_lead">Instale no cliente e no servidor. Escolha o arquivo da sua versão exata do Minecraft e do seu loader.</p>
+    <div class="card scroll"><table class="stack" id="versT"></table></div>
+    <p class="note" data-i18n="forge_note">No Forge 26.4, o botão com seta na tela do cinto tira o cinto.</p>
+    <div class="pb mt">
+      <img src="../assets/shots/with-potion-belt.jpg" alt="" loading="lazy" width="1280" height="720">
+      <div><h3 data-i18n="pb_t">Melhor com o Potion Belt</h3><p data-i18n="pb_d">Feito para usar junto com o Potion Belt. Cada um tem seu slot, seu lado da tela e suas teclas.</p><p class="mt-s"><a class="btn alt" href="https://the-steel-soul.github.io/potion-belt/" data-i18n="pb_link">Ver o site do Potion Belt</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="sec community">
+  <div class="wrap com-in">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Feito por um brasileiro</span></p>
+    <h2 data-i18n="com_title">Um produtor independente, com a comunidade</h2>
+    <p class="lead2" data-i18n="com_text">The Steel Soul faz mods de Minecraft por conta própria, sem estúdio nem empresa por trás. A gente conta com a comunidade, e o seu apoio faz toda a diferença.</p>
+    <div class="row center">
+      <a class="btn gold patreon-link" data-i18n="com_patreon" target="_blank" rel="noopener">Apoiar no Patreon</a>
+      <span class="btn alt disabled" aria-disabled="true" data-i18n="com_discord">Discord: em breve</span>
+      <a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">Todos os mods do The Steel Soul</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="foot">Feito por um brasileiro, The Steel Soul, para jogadores do mundo todo.</span></p>
+    <div class="row"><a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">Baixar no CurseForge</a><a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">Apoiar o criador</a><a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">Todos os mods do The Steel Soul</a></div>
+    <small><span data-i18n="footer_disc">Não é um produto oficial do Minecraft. Não é aprovado pela Mojang ou pela Microsoft nem associado a elas.</span> <span class="ver"></span></small>
+  </div>
+</footer>
+
+<script>window.FIXED_LANG='pt';window.SITE_BASE='../';</script>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>

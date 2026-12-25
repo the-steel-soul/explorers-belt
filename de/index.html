@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Explorer&#x27;s Belt: ein Minecraft-Gürtel für Werkzeuge und Wurfgegenstände</title>
+<meta name="description" content="Explorer&#x27;s Belt ist eine Minecraft-Mod: drei Gürtel für Schere, Perlen, Fernrohr, Kompasse und mehr. Eine Taste benutzt den Gegenstand, oder wähle ihn im Rad. Von einem Brasilianer gemacht.">
+<meta property="og:title" content="Explorer's Belt">
+<meta property="og:description" content="A belt for your tools and throwables. Made by a Brazilian.">
+<meta property="og:image" content="https://the-steel-soul.github.io/explorers-belt/assets/og.jpg">
+<meta property="og:type" content="website"><meta property="og:url" content="https://the-steel-soul.github.io/explorers-belt/de/">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/favicon.png">
+<link rel="canonical" href="https://the-steel-soul.github.io/explorers-belt/de/">
+<link rel="alternate" hreflang="en" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="alternate" hreflang="pt-BR" href="https://the-steel-soul.github.io/explorers-belt/pt/">
+<link rel="alternate" hreflang="es" href="https://the-steel-soul.github.io/explorers-belt/es/">
+<link rel="alternate" hreflang="zh-CN" href="https://the-steel-soul.github.io/explorers-belt/zh/">
+<link rel="alternate" hreflang="de" href="https://the-steel-soul.github.io/explorers-belt/de/">
+<link rel="alternate" hreflang="fr" href="https://the-steel-soul.github.io/explorers-belt/fr/">
+<link rel="alternate" hreflang="ja" href="https://the-steel-soul.github.io/explorers-belt/ja/">
+<link rel="alternate" hreflang="hi" href="https://the-steel-soul.github.io/explorers-belt/hi/">
+<link rel="alternate" hreflang="x-default" href="https://the-steel-soul.github.io/explorers-belt/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Rubik:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<nav class="top" aria-label="Sections">
+  <div class="wrap top-in">
+    <div class="menu">
+      <a href="#features" data-i18n="nav_features">Funktionen</a><a href="#demo" data-i18n="nav_demo">Ausprobieren</a><a href="#gallery" data-i18n="nav_gallery">Im Spiel</a>
+      <a href="#belts" data-i18n="nav_belts">Gürtel</a><a href="#items" data-i18n="nav_items">Was passt</a><a href="#recipes" data-i18n="nav_recipes">Rezepte</a>
+      <a href="#controls" data-i18n="nav_config">Steuerung</a><a href="#versions" data-i18n="nav_versions">Versionen</a><a href="#community" data-i18n="nav_support">Unterstützen</a>
+    </div>
+    <span class="br-top"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Von einem Brasilianer gemacht</span></span>
+    <label class="lang"><span class="sr" data-i18n="lang">Sprache</span><select id="langSel" aria-label="Language"></select></label>
+  </div>
+</nav>
+
+<main id="top">
+<header class="capa">
+  <div class="wrap">
+    <h1>Explorer's Belt</h1>
+    <p class="sub" data-i18n="hero_lead">Schere, Perlen, ein Fernrohr, zwei Kompasse... und schon ist die halbe Schnellleiste weg. Explorer's Belt gibt ihnen einen Platz an deiner Hüfte. Eine Taste, und der Gegenstand tut seine Arbeit.</p>
+    <div class="row">
+      <a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">Auf CurseForge herunterladen</a>
+      <a class="btn alt" href="#demo" data-i18n="cta_demo">Im Browser ausprobieren</a>
+      <a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">Unterstützen</a>
+    </div>
+    <p class="soon-note" data-i18n="soon">CurseForge prüft die Mod gerade. Der Download öffnet bald.</p>
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Von einem Brasilianer gemacht</span></p>
+    <div class="hero-belts">
+      <img src="../assets/img/explorers_belt.png" alt="Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/advanced_explorers_belt.png" alt="Advanced Explorer's Belt" width="96" height="96">
+      <img src="../assets/img/master_explorers_belt.png" alt="Master Explorer's Belt" width="96" height="96">
+    </div>
+    <img class="hero-shot" src="../assets/shots/worn.jpg" alt="A player wearing the Master Explorer's Belt with tools hanging from it" width="1280" height="720">
+  </div>
+</header>
+<div class="topo"><div class="wrap"><dl class="stats">
+  <div><dt>3</dt><dd data-i18n="stat_belts">Gürtel</dd></div>
+  <div><dt>3 – 5</dt><dd data-i18n="stat_slots">Plätze pro Gürtel</dd></div>
+  <div><dt>7</dt><dd data-i18n="stat_targets">Versionen und Loader</dd></div>
+</dl></div></div>
+
+<section id="features" class="sec">
+  <div class="wrap grid4">
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/shears.png" alt=""></div><h3 data-i18n="f1_t">Eine Taste raus, dieselbe zurück</h3><p data-i18n="f1_d">Schere, Feuerzeug und Pinsel springen in deine Hand. Dieselbe Taste legt sie zurück, und der Gegenstand, den du hieltest, kehrt an seinen Platz zurück.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/ender_pearl.png" alt=""></div><h3 data-i18n="f2_t">Vom Gürtel geworfen</h3><p data-i18n="f2_d">Enderperlen, Schneebälle, Eier und Windkugeln fliegen direkt von der Hüfte, mit normalem Klang und Abklingzeit.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/spyglass.png" alt=""></div><h3 data-i18n="f3_t">Fernrohr und Kompasse</h3><p data-i18n="f3_d">Taste halten zum Zoomen. Kompasse bleiben neben der Zweithand auf dem Bildschirm.</p></article>
+    <article class="feat gui reveal"><div class="ico cel"><img src="../assets/img/compass_16.png" alt=""></div><h3 data-i18n="f4_t">Tasten oder Rad</h3><p data-i18n="f4_d">Z, X, C, V und B nutzen die Plätze 1 bis 5. R halten für das Rad. Jede Taste lässt sich ändern.</p><div class="keys"><kbd>Z</kbd><kbd>X</kbd><kbd>C</kbd><kbd>V</kbd><kbd>B</kbd><kbd>R</kbd></div></article>
+  </div>
+</section>
+
+<section id="demo" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="demo_t">Ausprobieren</h2>
+    <p class="lead2" data-i18n="demo_lead">Drücke Z, X, C, V und B oder tippe auf die Knöpfe unter dem Bildschirm. Die Schere geht in die Hand und zurück, Perle und Feuerkugel werden mit Abklingzeit geworfen, das Fernrohr zoomt und der Kompass erscheint neben der Zweithand.</p>
+    <div class="stage sky"><canvas id="demoCanvas" width="1440" height="600" aria-label="Interactive model of the game screen"></canvas></div>
+    <div class="demo-keys" id="demoKeys"></div>
+    <p class="note"><span data-i18n="demo_note">Ein kleines Modell des Spielbildschirms, im Browser gezeichnet.</span> <button class="btn sm alt" id="refill" type="button" data-i18n="btn_refill">Auffüllen</button></p>
+  </div>
+</section>
+
+<section id="gallery" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="gal_t">Im Spiel</h2>
+    <p class="lead2" data-i18n="gal_lead">Echte Aufnahmen aus Minecraft 26.4 und 1.21.1.</p>
+    <div class="gal">
+      <figure><img src="../assets/shots/three-belts.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_three">Drei Gürtel: 3, 4 und 5 Plätze. Was du trägst, ist am Körper zu sehen.</figcaption></figure>
+      <figure><img src="../assets/shots/hud.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_hud">Gürtel über der Schnellleiste, Kompass neben der Zweithand.</figcaption></figure>
+      <figure><img src="../assets/shots/wheel.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_wheel">Auswahlrad: R halten, zeigen, loslassen. Die Taste lässt sich ändern.</figcaption></figure>
+      <figure><img src="../assets/shots/belt-screen.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_screen">Gürtel-Oberfläche: Schleichen + Rechtsklick öffnet. Keine Werkbank nötig.</figcaption></figure>
+      <figure><img src="../assets/shots/spyglass.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_spyglass">Fernrohr: Taste halten zum Zoomen, direkt vom Gürtel.</figcaption></figure>
+      <figure><img src="../assets/shots/worn.jpg" alt="" loading="lazy" width="1280" height="720"><figcaption data-i18n="cap_worn">Am Körper: Werkzeuge hängen am Gürtel, Wurfgeschosse stecken in Taschen.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section id="belts" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="belts_t">Drei Gürtel</h2>
+    <p class="lead2"><span data-i18n="belts_lead">Beim Aufwerten bleibt der ganze Inhalt im Gürtel.</span> <span data-i18n="open_how">Rechtsklick legt den Gürtel an. Schleichen + Rechtsklick öffnet ihn, in der Hand oder in jedem Inventar. Keine Werkbank nötig.</span></p>
+    <div class="belts" id="beltGrid"></div>
+  </div>
+</section>
+
+<section id="items" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="items_t">Was in den Gürtel passt</h2>
+    <div class="items-list">
+      <div class="gui it"><div class="icons"><img src="../assets/img/shears.png" alt=""><img src="../assets/img/flint_and_steel.png" alt=""><img src="../assets/img/brush.png" alt=""></div><p><b data-i18n="it_tools_t">Schere, Feuerzeug, Pinsel</b>: <span data-i18n="it_tools_d">gehen in deine Hand. Dieselbe Taste legt sie zurück, und dein vorheriger Gegenstand kehrt an seinen Platz zurück.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/ender_pearl.png" alt=""><img src="../assets/img/snowball.png" alt=""><img src="../assets/img/egg.png" alt=""><img src="../assets/img/wind_charge.png" alt=""></div><p><b data-i18n="it_throw_t">Enderperle, Schneeball, Eier, Windkugel</b>: <span data-i18n="it_throw_d">direkt vom Gürtel geworfen, mit normalem Klang und Abklingzeit.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/fire_charge.png" alt=""></div><p><b data-i18n="it_fire_t">Feuerkugel</b>: <span data-i18n="it_fire_d">schießt eine kleine Lohen-Feuerkugel. Keine Explosion, 1 Sekunde Abklingzeit.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/spyglass.png" alt=""></div><p><b data-i18n="it_spy_t">Fernrohr</b>: <span data-i18n="it_spy_d">Taste halten zum Zoomen. Über das Rad bleibt es aktiv, bis du die Radtaste erneut drückst.</span></p></div>
+      <div class="gui it"><div class="icons"><img src="../assets/img/compass_16.png" alt=""><img src="../assets/img/recovery_compass_16.png" alt=""></div><p><b data-i18n="it_comp_t">Kompass und Bergungskompass</b>: <span data-i18n="it_comp_d">bleiben neben dem Zweithand-Platz auf dem Bildschirm. Die Taste blendet sie aus oder ein.</span></p></div>
+    </div>
+    <p class="note" data-i18n="it_note">Die Windkugel gibt es erst ab Minecraft 1.21, daher fehlt sie in der Version 1.20.1. Ein Werkzeug in der Hand kehrt auch zurück, wenn du den Schnellleisten-Platz wechselst oder ein Inventar öffnest.</p>
+  </div>
+</section>
+
+<section id="recipes" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="recipes_t">Rezepte</h2>
+    <p class="lead2" data-i18n="recipes_lead">Beim Aufwerten bleibt der ganze Inhalt im Gürtel.</p>
+    <div class="recipes" id="recipeGrid"></div>
+  </div>
+</section>
+
+<section id="controls" class="sec">
+  <div class="wrap">
+    <h2 data-i18n="keys_t">Steuerung</h2>
+    <p class="lead2" data-i18n="keys_lead">Nur Tasten, nur das Rad oder beides. Jede Taste lässt sich in den Gürtel-Einstellungen oder im Steuerungsmenü von Minecraft ändern, auch Maustasten funktionieren. Eine bereits belegte Taste wird rot angezeigt, Esc lässt sie leer.</p>
+    <div class="two">
+      <div class="card"><table class="stack" id="keysT"></table></div>
+      <div class="card"><h3 data-i18n="mode_t">Auswahl</h3><ul class="list"><li data-i18n="m_both">Tasten und Rad (Standard)</li><li data-i18n="m_keys">Eine Taste pro Platz</li><li data-i18n="m_wheel">Rad</li></ul></div>
+    </div>
+    <div class="two mt-s">
+      <div class="card"><h3 data-i18n="opts_t">Gürtel-Einstellungen</h3><p class="note" data-i18n="opts_lead">Über den Knopf in der Gürtel-Oberfläche oder das Mod-Menü öffnen.</p><ul class="list mt-s"><li data-i18n="o_hud">Gürtel auf dem Bildschirm zeigen</li><li data-i18n="o_keys">Tastennamen</li><li data-i18n="o_empty">Leere Plätze</li><li data-i18n="o_size">Größe</li><li data-i18n="o_pos">Position von Gürtel und Kompass, seitlich und in der Höhe</li><li data-i18n="o_reset">Zurücksetzen</li></ul></div>
+      <div class="card"><h3 data-i18n="srv_t">Für Server und Modpacks</h3><p data-i18n="srv_file">In config/explorers_belt-server.properties:</p>
+        <ul class="list mt-s"><li><code>fireballs</code>: <span data-i18n="srv_fb">schaltet die Feuerkugel ein oder aus.</span></li><li><code>fireballsLightFires</code>: <span data-i18n="srv_light">ob die Feuerkugel Feuer legt.</span></li><li><code>fireballCooldownTicks</code>: <span data-i18n="srv_cd">Abklingzeit der Feuerkugel in Ticks (20 Ticks = 1 s).</span></li></ul>
+        <p class="note" data-i18n="srv_tags">Gegenstände anderer Mods per Datenpaket hinzufügen, mit den Tags explorers_belt:tools, explorers_belt:throwables und explorers_belt:compasses.</p><p class="note" data-i18n="ing">Im Spiel spricht die Mod Englisch, brasilianisches Portugiesisch und Spanisch.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="versions" class="sec dark">
+  <div class="wrap">
+    <h2 data-i18n="versions_t">Versionen und Loader</h2>
+    <p class="lead2" data-i18n="versions_lead">Auf Client und Server installieren. Wähle die Datei für deine genaue Minecraft-Version und deinen Loader.</p>
+    <div class="card scroll"><table class="stack" id="versT"></table></div>
+    <p class="note" data-i18n="forge_note">Unter Forge 26.4 nimmt der Pfeilknopf in der Gürtel-Oberfläche den Gürtel ab.</p>
+    <div class="pb mt">
+      <img src="../assets/shots/with-potion-belt.jpg" alt="" loading="lazy" width="1280" height="720">
+      <div><h3 data-i18n="pb_t">Besser mit Potion Belt</h3><p data-i18n="pb_d">Gemacht, um zusammen mit Potion Belt getragen zu werden. Jeder hat seinen eigenen Platz, seine Bildschirmseite und seine Tasten.</p><p class="mt-s"><a class="btn alt" href="https://the-steel-soul.github.io/potion-belt/" data-i18n="pb_link">Zur Potion-Belt-Seite</a></p></div>
+    </div>
+  </div>
+</section>
+
+<section id="community" class="sec community">
+  <div class="wrap com-in">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="made_by">Von einem Brasilianer gemacht</span></p>
+    <h2 data-i18n="com_title">Ein unabhängiger Entwickler, mit der Community</h2>
+    <p class="lead2" data-i18n="com_text">The Steel Soul entwickelt Minecraft-Mods unabhängig, ohne Studio oder Firma. Wir zählen auf die Community, und deine Unterstützung macht den Unterschied.</p>
+    <div class="row center">
+      <a class="btn gold patreon-link" data-i18n="com_patreon" target="_blank" rel="noopener">Auf Patreon unterstützen</a>
+      <span class="btn alt disabled" aria-disabled="true" data-i18n="com_discord">Discord: kommt bald</span>
+      <a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">Alle Mods von The Steel Soul</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="br"><svg width="30" height="21" viewBox="0 0 30 21" aria-hidden="true"><path fill="#009b3a" d="M0 0h30v21H0z"/><path fill="#fedf00" d="M15 2l12 8.5-12 8.5L3 10.5z"/><circle cx="15" cy="10.5" r="4.6" fill="#002776"/><path d="M10.7 9.6c3-.6 6.3.4 8.5 2.7" fill="none" stroke="#fff" stroke-width=".9"/></svg><span data-i18n="foot">Von einem Brasilianer, The Steel Soul, für Spieler auf der ganzen Welt.</span></p>
+    <div class="row"><a class="btn cf-link" data-i18n="cta_download" target="_blank" rel="noopener">Auf CurseForge herunterladen</a><a class="btn alt patreon-link" data-i18n="support_btn" target="_blank" rel="noopener">Unterstützen</a><a class="btn alt" href="https://the-steel-soul.github.io/" data-i18n="com_allmods">Alle Mods von The Steel Soul</a></div>
+    <small><span data-i18n="footer_disc">Kein offizielles Minecraft-Produkt. Nicht von Mojang oder Microsoft genehmigt oder mit ihnen verbunden.</span> <span class="ver"></span></small>
+  </div>
+</footer>
+
+<script>window.FIXED_LANG='de';window.SITE_BASE='../';</script>
+<script src="../config.js"></script>
+<script src="../i18n.js"></script>
+<script src="../app.js"></script>
+</body>
+</html>
