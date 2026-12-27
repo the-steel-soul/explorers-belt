@@ -4,5 +4,5 @@ window.SITE = {
   patreon: "https://www.patreon.com/the_steel_soul",
   site: "https://the-steel-soul.github.io/explorers-belt/",
   approved: false,
-  version: "1.0.0"
+  version: "1.0.1"
 };

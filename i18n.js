@@ -49,7 +49,7 @@ I18N.en = {
   ing: "In the game, the mod speaks English, Brazilian Portuguese and Spanish.",
   versions_t: "Versions and loaders", versions_lead: "Install it on the client and on the server. Pick the file for your exact Minecraft version and loader.",
   th_mc: "Minecraft", th_loader: "Loader", th_also: "Also install", dep_none: "Nothing, the belt has its own slot",
-  forge_note: "On Forge 26.4, the arrow button on the belt screen takes the belt off.",
+  forge_note: "Where the belt has its own slot, the arrow button on the belt screen takes the belt off.",
   pb_t: "Better with Potion Belt", pb_d: "Made to be worn together with Potion Belt. Each one has its own slot, its own side of the screen and its own keys.", pb_link: "Visit the Potion Belt site",
   support_t: "Support the mod", support_d: "Explorer's Belt is free and made in Brazil by one developer in his spare time. If it made your adventures better, your support helps keep the updates coming."
 };
@@ -102,7 +102,7 @@ I18N.pt = {
   ing: "No jogo, o mod fala inglês, português do Brasil e espanhol.",
   versions_t: "Versões e loaders", versions_lead: "Instale no cliente e no servidor. Escolha o arquivo da sua versão exata do Minecraft e do seu loader.",
   th_mc: "Minecraft", th_loader: "Loader", th_also: "Instale junto", dep_none: "Nada, o cinto tem slot próprio",
-  forge_note: "No Forge 26.4, o botão com seta na tela do cinto tira o cinto.",
+  forge_note: "Onde o cinto tem slot próprio, o botão com seta na tela do cinto tira o cinto.",
   pb_t: "Melhor com o Potion Belt", pb_d: "Feito para usar junto com o Potion Belt. Cada um tem seu slot, seu lado da tela e suas teclas.", pb_link: "Ver o site do Potion Belt",
   support_t: "Apoie o mod", support_d: "O Explorer's Belt é gratuito e feito no Brasil por um desenvolvedor no tempo livre. Se ele deixou suas aventuras melhores, seu apoio ajuda a manter as atualizações."
 };
@@ -155,7 +155,7 @@ I18N.es = {
   ing: "En el juego, el mod habla inglés, portugués de Brasil y español.",
   versions_t: "Versiones y loaders", versions_lead: "Instálalo en el cliente y en el servidor. Elige el archivo de tu versión exacta de Minecraft y de tu loader.",
   th_mc: "Minecraft", th_loader: "Loader", th_also: "Instala también", dep_none: "Nada, el cinturón tiene su propio espacio",
-  forge_note: "En Forge 26.4, el botón con flecha de la pantalla del cinturón te lo quita.",
+  forge_note: "Donde el cinturón tiene su propio espacio, el botón con flecha de su pantalla te lo quita.",
   pb_t: "Mejor con Potion Belt", pb_d: "Hecho para llevarlo junto con Potion Belt. Cada uno tiene su espacio, su lado de la pantalla y sus teclas.", pb_link: "Ver el sitio de Potion Belt",
   support_t: "Apoya el mod", support_d: "Explorer's Belt es gratuito y está hecho en Brasil por un solo desarrollador en su tiempo libre. Si mejoró tus aventuras, tu apoyo ayuda a que sigan llegando actualizaciones."
 };
@@ -208,7 +208,7 @@ I18N.zh = {
   ing: "游戏内，本模组支持英语、巴西葡萄牙语和西班牙语。",
   versions_t: "版本与加载器", versions_lead: "客户端和服务器都需要安装。请选择与你的 Minecraft 版本和加载器完全对应的文件。",
   th_mc: "Minecraft", th_loader: "加载器", th_also: "还需安装", dep_none: "无需，腰带有自己的槽位",
-  forge_note: "在 Forge 26.4 中，腰带界面上的箭头按钮可以取下腰带。",
+  forge_note: "在腰带有自己槽位的版本中，腰带界面上的箭头按钮可以取下腰带。",
   pb_t: "搭配 Potion Belt 更好用", pb_d: "专为与 Potion Belt 一起佩戴而设计。两者各有自己的槽位、屏幕一侧和按键。", pb_link: "访问 Potion Belt 网站",
   support_t: "支持这个模组", support_d: "Explorer's Belt 免费，由巴西的一位开发者利用业余时间制作。如果它让你的冒险更好玩，你的支持能帮助更新持续下去。"
 };
@@ -261,7 +261,7 @@ I18N.de = {
   ing: "Im Spiel spricht die Mod Englisch, brasilianisches Portugiesisch und Spanisch.",
   versions_t: "Versionen und Loader", versions_lead: "Auf Client und Server installieren. Wähle die Datei für deine genaue Minecraft-Version und deinen Loader.",
   th_mc: "Minecraft", th_loader: "Loader", th_also: "Zusätzlich installieren", dep_none: "Nichts, der Gürtel hat einen eigenen Platz",
-  forge_note: "Unter Forge 26.4 nimmt der Pfeilknopf in der Gürtel-Oberfläche den Gürtel ab.",
+  forge_note: "Wo der Gürtel einen eigenen Platz hat, nimmt der Pfeilknopf in der Gürtel-Oberfläche ihn ab.",
   pb_t: "Besser mit Potion Belt", pb_d: "Gemacht, um zusammen mit Potion Belt getragen zu werden. Jeder hat seinen eigenen Platz, seine Bildschirmseite und seine Tasten.", pb_link: "Zur Potion-Belt-Seite",
   support_t: "Unterstütze die Mod", support_d: "Explorer's Belt ist kostenlos und wird in Brasilien von einem einzelnen Entwickler in seiner Freizeit gemacht. Wenn sie deine Abenteuer besser gemacht hat, hilft deine Unterstützung, dass weitere Updates kommen."
 };
@@ -314,7 +314,7 @@ I18N.fr = {
   ing: "En jeu, le mod parle anglais, portugais du Brésil et espagnol.",
   versions_t: "Versions et loaders", versions_lead: "À installer sur le client et sur le serveur. Choisissez le fichier correspondant exactement à votre version de Minecraft et à votre loader.",
   th_mc: "Minecraft", th_loader: "Loader", th_also: "À installer aussi", dep_none: "Rien, la ceinture a son propre emplacement",
-  forge_note: "Sous Forge 26.4, le bouton flèche de l'écran de la ceinture retire la ceinture.",
+  forge_note: "Quand la ceinture a son propre emplacement, le bouton flèche de son écran la retire.",
   pb_t: "Mieux avec Potion Belt", pb_d: "Conçu pour être porté avec Potion Belt. Chacun a son emplacement, son côté de l'écran et ses touches.", pb_link: "Voir le site de Potion Belt",
   support_t: "Soutenir le mod", support_d: "Explorer's Belt est gratuit et fait au Brésil par un seul développeur sur son temps libre. S'il a rendu vos aventures meilleures, votre soutien aide à garder les mises à jour."
 };
@@ -367,7 +367,7 @@ I18N.ja = {
   ing: "ゲーム内では、MOD は英語・ブラジルポルトガル語・スペイン語に対応しています。",
   versions_t: "バージョンとローダー", versions_lead: "クライアントとサーバーの両方に入れてください。お使いの Minecraft バージョンとローダーに完全に合うファイルを選びます。",
   th_mc: "Minecraft", th_loader: "ローダー", th_also: "一緒に入れるもの", dep_none: "不要。ベルト専用のスロットがあります",
-  forge_note: "Forge 26.4 では、ベルトの画面の矢印ボタンでベルトを外します。",
+  forge_note: "ベルト専用のスロットがある版では、ベルトの画面の矢印ボタンでベルトを外します。",
   pb_t: "Potion Belt と一緒に", pb_d: "Potion Belt と一緒に装着できるように作られています。それぞれ専用のスロット、画面の側、キーがあります。", pb_link: "Potion Belt のサイトへ",
   support_t: "MOD を応援する", support_d: "Explorer's Belt は無料で、ブラジルの開発者が一人で空き時間に作っています。冒険が楽しくなったなら、応援がアップデートを続ける力になります。"
 };
@@ -420,7 +420,7 @@ I18N.hi = {
   ing: "गेम में मॉड अंग्रेज़ी, ब्राज़ीली पुर्तगाली और स्पेनिश में है।",
   versions_t: "वर्ज़न और लोडर", versions_lead: "क्लाइंट और सर्वर दोनों पर इंस्टॉल करें। अपने Minecraft वर्ज़न और लोडर से बिल्कुल मेल खाती फ़ाइल चुनें।",
   th_mc: "Minecraft", th_loader: "लोडर", th_also: "साथ में इंस्टॉल करें", dep_none: "कुछ नहीं, बेल्ट का अपना स्लॉट है",
-  forge_note: "Forge 26.4 पर बेल्ट की स्क्रीन का तीर वाला बटन बेल्ट उतारता है।",
+  forge_note: "जहाँ बेल्ट का अपना स्लॉट है, वहाँ बेल्ट की स्क्रीन का तीर वाला बटन बेल्ट उतारता है।",
   pb_t: "Potion Belt के साथ और बेहतर", pb_d: "Potion Belt के साथ पहनने के लिए बनाया गया। दोनों का अपना स्लॉट, स्क्रीन की अपनी तरफ़ और अपनी कीज़ हैं।", pb_link: "Potion Belt की साइट देखें",
   support_t: "मॉड का साथ दें", support_d: "Explorer's Belt मुफ़्त है और ब्राज़ील का एक डेवलपर इसे अपने खाली समय में बनाता है। अगर इससे आपके रोमांच बेहतर हुए, तो आपका सहयोग अपडेट जारी रखने में मदद करता है।"
 };

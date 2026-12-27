@@ -38,9 +38,10 @@ function renderTexts(){
     [esc(t('k_slots')), ['Z','X','C','V','B'].map(kb).join(' ')], [esc(t('k_wheel')), kb('R')], [esc(t('k_open')), kb('U')],
     [esc(t('k_with')), esc(t('k_with_v')) + ' ' + ['H','J','K','N','M'].map(kb).join(' ')]]);
   rows('versT', [t('th_mc'), t('th_loader'), t('th_also')], [
-    ['1.20.1', 'Forge', 'Curios API'], ['1.20.1', 'Fabric', 'Fabric API, Trinkets'], ['1.21.1', 'NeoForge', 'Curios API'],
-    ['1.21.1', 'Fabric', 'Fabric API, Trinkets'], ['26.4', 'NeoForge', 'Curios API'], ['26.4', 'Fabric', 'Fabric API, Trinkets Updated'],
-    ['26.4', 'Forge', esc(t('dep_none'))]]);
+    ['1.20.1', 'Forge', 'Curios API'], ['1.20.1, 1.21.1', 'Fabric', 'Fabric API, Trinkets'],
+    ['1.21.1, 1.21.4, 1.21.5, 1.21.10, 1.21.11, 26.1 - 26.4', 'NeoForge', 'Curios API'], ['1.21.2, 1.21.3, 1.21.6 - 1.21.9', 'NeoForge', esc(t('dep_none'))],
+    ['1.21.2 - 1.21.10', 'Fabric', 'Fabric API'], ['1.21.11, 26.1 - 26.4', 'Fabric', 'Fabric API, Trinkets Updated'],
+    ['1.21.3 - 1.21.11, 26.1 - 26.4', 'Forge', esc(t('dep_none'))]]);
   $('demoKeys').innerHTML = DEMO_SLOTS.map((s, i) => `<button type="button" data-i="${i}"><span>${'ZXCVB'[i]}</span><img src="${A}${s.item}.png" alt="${nm(s.item)}"></button>`).join('');
   $('demoKeys').querySelectorAll('button').forEach(b => b.onclick = () => press(+b.dataset.i, 'tap'));
 }
